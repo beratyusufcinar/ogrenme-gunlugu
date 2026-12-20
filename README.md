@@ -1,5 +1,4 @@
 # Öğrenme Günlüğüm
 Burada yaptığımız ödevle birlikte github kullanımının pratiğini yapacağız
 ## Notlar
-| Tarih | Konu | Not dosyası |
-|---|---|---|
+| 20.12.2026 | % operatörü kullanımı |[listeler/liste.md](listeler/liste.md)|
